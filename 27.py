@@ -11,5 +11,5 @@ class Solution:
                 i += 1
         return len(nums)
 
-s = Solution()
-print(s.removeElement([3,2,2,3], 3))
+# s = Solution()
+# print(s.removeElement([3,2,2,3], 3))
