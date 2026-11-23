@@ -8,5 +8,5 @@ class Solution:
         return Counter(s) == Counter(t)
 
 
-s = Solution()
-print(s.isAnagram("anagram", "nagaram"))
+# s = Solution()
+# print(s.isAnagram("anagram", "nagaram"))
