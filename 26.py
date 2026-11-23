@@ -1,6 +1,7 @@
 """Remove Duplicates from Sorted Array.
 Сложность: O(n^2)"""
 
+
 class Solution:
     def removeDuplicates(self, nums: list[int]) -> int:
         i = 1
