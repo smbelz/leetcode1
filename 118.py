@@ -1,14 +1,16 @@
 """Pascal Triangle.
-Сложность: О()"""
+Сложность: О(n^2)"""
 
 
 class Solution:
     def generate(self, numRows: int) -> list[list[int]]:
-        row = [1]
-        for i in range(1, numRows):
-            yield row
-            row = [1] + [row[i] + row[i + 1] for i in range(1, numRows - 1)] + [1]
+        def iter():
+            row = [1]
+            for i in range(numRows):
+                yield row
+                row = [1] + [row[i] + row[i + 1] for i in range(len(row) - 1)] + [1]
+        return list(iter())
 
 
 s = Solution()
-print(s.generate(5))
+print(list(s.generate(5)))
