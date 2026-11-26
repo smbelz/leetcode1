@@ -12,5 +12,5 @@ class Solution:
         return list(iter())
 
 
-s = Solution()
-print(list(s.generate(5)))
+# s = Solution()
+# print(list(s.generate(5)))
