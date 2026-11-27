@@ -1,5 +1,5 @@
 """Group Anagrams.
-Сложность: О()"""
+Сложность: О(n*mlogm), n - количество строк, m - максимальная из длин этих строк"""
 from collections import defaultdict
 
 
