@@ -15,5 +15,5 @@ class Solution:
         return maxi
 
 
-s = Solution()
-print(s.longestConsecutive([100,4,200,1,3,2]))
+# s = Solution()
+# print(s.longestConsecutive([100,4,200,1,3,2]))
