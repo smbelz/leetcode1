@@ -4,12 +4,12 @@
 
 class Solution:
     def longestConsecutive(self, nums: list[int]) -> int:
-        set_nums = set(nums)
+        nums = set(nums)
         maxi = 0
         for num in nums:
-            if num - 1 not in set_nums:
+            if num - 1 not in nums:
                 cnt = 1
-                while num + cnt in set_nums:
+                while num + cnt in nums:
                     cnt += 1
                 maxi = max(maxi, cnt)
         return maxi
