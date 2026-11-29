@@ -1,5 +1,6 @@
 """Contains Duplicate II.
-Сложность: О(n)"""
+Сложность по времени: O(n)
+Сложность по памяти: О(n)"""
 
 
 class Solution:

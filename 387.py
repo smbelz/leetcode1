@@ -1,5 +1,6 @@
 """First Unique Character in a String.
-Сложность: O(n)"""
+Сложность по времени: O(n)
+Сложность по памяти: О(n)"""
 
 
 from collections import Counter

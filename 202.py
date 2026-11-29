@@ -1,5 +1,6 @@
 """Happy Number.
-Сложность: O(logn)"""
+Сложность по времени: O(logn)
+Сложность по памяти: О(logn)"""
 
 
 class Solution:

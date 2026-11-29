@@ -1,5 +1,6 @@
 """Longest Consecutive Sequence.
-Сложность: О(n)"""
+Сложность по времени: О(n)
+Сложность по времени: О(n)"""
 
 
 class Solution:

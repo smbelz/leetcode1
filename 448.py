@@ -1,5 +1,6 @@
 """Find All Numbers Disappeared in an Array.
-Сложность: О(n)"""
+Сложность по времени: О(n)
+Сложность по памяти: О(n)"""
 
 
 class Solution:

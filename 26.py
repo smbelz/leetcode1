@@ -1,5 +1,6 @@
 """Remove Duplicates from Sorted Array.
-Сложность: O(n^2)"""
+Сложность по времени: O(n^2)
+Сложность по памяти: O(1)"""
 
 
 class Solution:
